@@ -1,4 +1,4 @@
-package com.rohitdhiman.net.controller;
+package net.rohitdhiman.compoundingCalculator.controller;
 
 import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.GetMapping;

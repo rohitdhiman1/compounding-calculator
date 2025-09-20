@@ -1,12 +1,20 @@
 
 # Compounding Calculator
+# Compounding Calculator
+
+**Project Structure:**
+
+```
+src/main/java/net/rohitdhiman/compoundingCalculator/
+    CompoundingCalculatorApplication.java
+    controller/
+        WebController.java
+```
+
+**Maven groupId:** `net.rohitdhiman.compoundingCalculator`
 
 A simple web-based compounding calculator built with Spring Boot and Vue.js. The application features:
 
-- Modern, user-friendly UI
-- Input validation and error messages
-- Responsive design for desktop and mobile
-- Automatic formatting of large numbers with commas for readability
 
 Only compounding calculations are supported.
 
